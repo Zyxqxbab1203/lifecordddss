@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坟墓 · 不朽之身 —— 重现辛追特展 | 湖南省博物院</title>
+<meta name="description" content="湖南省博物院「坟墓·不朽之身——重现辛追特展」：马王堆一号汉墓、辛追身世与出土文物完整导览。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=111">
+</head>
+<body>
+<!-- 合并长滚动单页：封面 / 发现 / 引言 / 文物 / 常见问题 五章节纵向堆叠，
+     章节间以页内锚点跳转；文物档案仍进入各自的 object-*.html 详情页。 -->
+<div class="page page-merged">
+
+  <!-- ① 封面：首屏 + 章节导航（设计 1280 × 767） -->
+  <section class="screen screen-hero" id="top" aria-label="封面">
+    <div class="frame frame-cover">
+      <header class="hero">
+        <a class="stamp" href="#top" aria-label="湖南省博物院">
+          <span class="stamp-frame">
+            <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796308733/museum-stamp.webp" alt="湖南省博物院" width="192" height="192">
+          </span>
+        </a>
+
+        <p class="hero-en hero-en-main">The Immortal Body</p>
+
+        <h1 class="hero-title" aria-label="坟墓 · 不朽之身">
+          <span class="title-main">不朽之身</span>
+          <span class="title-side">坟墓</span>
+          <span class="title-dot" aria-hidden="true"></span>
+        </h1>
+
+        <p class="hero-en hero-en-side">Burial Tomb</p>
+
+        <div class="hero-caption">
+          <h2>重现<br>辛追特展</h2>
+          <p class="hero-caption-en">Recreating the Special<br>Exhibition of Xin Zhui</p>
+        </div>
+
+        <!-- 右侧文物拼贴：开屏时由中心向外散开 -->
+        <div class="hero-stage" role="img" aria-label="辛追墓出土文物拼贴：T形帛画、印章、漆盒、素纱襌衣与棺椁">
+          <div class="stage-base" aria-hidden="true"></div>
+          <span class="piece p-tomb" aria-hidden="true"></span>
+          <span class="piece p-seal" aria-hidden="true"></span>
+          <span class="piece p-manuscript" aria-hidden="true"></span>
+          <span class="piece p-painting" aria-hidden="true"></span>
+          <span class="piece p-lacquer" aria-hidden="true"></span>
+          <span class="piece p-garment" aria-hidden="true"></span>
+        </div>
+
+        <img class="hero-tomb" src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796308777/hero-coffin.webp" alt="" aria-hidden="true">
+      </header>
+
+      <nav class="nav" aria-label="展览章节">
+        <a href="#discovery"><span>The Discovery</span><span>Behind Her Story</span></a>
+        <a href="#origin"><span>Who was Xin Zhui</span></a>
+        <a href="#objects"><span>Objects That Tell</span><span>Her Story</span></a>
+        <a href="#faq"><span>Common Questions</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ② 故事背后的发现（设计 1280 × 779） -->
+  <section class="screen screen-discovery" id="discovery" aria-label="故事背后的发现">
+    <div class="frame frame-discovery">
+      <section class="discovery" aria-labelledby="discovery-title">
+        <div class="discovery-left">
+          <p class="ghost-year" aria-hidden="true">1972</p>
+          <h1 id="discovery-title">马王堆一号汉墓<br><span class="title-sub">长沙·湖南</span></h1>
+          <p class="discovery-en">THE DISCOVERY OF XIN ZHUI</p>
+          <p class="discovery-desc">一座墓葬<br>让一个两千年前的女性重新出现</p>
+        </div>
+
+        <a class="discovery-strip" href="#origin">
+          <span class="strip-line strip-lead">故事背后的发现</span>
+          <span class="strip-line strip-sub">重新认识一位两千年前的女性
+            <svg class="arr" viewBox="0 0 30 12" fill="none" aria-hidden="true"><path d="M0 6h27M21.5 1l5.5 5-5.5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </span>
+        </a>
+
+        <div class="discovery-art">
+          <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796557624/discovery-bg-wide.jpg?v=5" alt="西汉 T形帛画：辛追形象与随侍人物，湖南省博物院藏">
+          <a class="hotspot hs-beauty" href="object-garment.html" aria-label="Beauty 容貌 - 素纱襌衣">
+            <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796268599/svg1.svg" alt="" aria-hidden="true">
+          </a>
+          <a class="hotspot hs-beliefs" href="object-painting.html" aria-label="Beliefs 信仰 - T形帛画">
+            <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796268826/svg_4.svg" alt="" aria-hidden="true">
+          </a>
+          <a class="hotspot hs-life" href="object-lacquer.html" aria-label="Life 生活 - 彩绘漆盒">
+            <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796268800/svg_3.svg" alt="" aria-hidden="true">
+          </a>
+          <a class="hotspot hs-identity" href="object-seal.html" aria-label="Identity 身份 - 妾辛追印">
+            <img src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796268766/svg_2.svg" alt="" aria-hidden="true">
+          </a>
+        </div>
+      </section>
+      <nav class="site-nav" aria-label="Exhibition Chapters">
+        <a href="#top"><span>Home</span></a>
+        <a href="#origin"><span>Who was Xin Zhui</span></a>
+        <a href="#objects"><span>Objects That Tell</span><span>Her Story</span></a>
+        <a href="#faq"><span>Common Questions</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ③ 身世初探 / 引言（设计 1280 × 793） -->
+  <section class="screen screen-origin" id="origin" aria-label="引言">
+    <div class="frame frame-origin">
+      <input class="archive-modal-toggle" type="checkbox" id="archive-modal-toggle" aria-label="展开身世初探档案">
+      <section class="origin" aria-labelledby="origin-title">
+        <div class="origin-left">
+          <h1 id="origin-title">引言</h1>
+
+          <div class="origin-copy origin-copy-cn">
+            <p>两千年的沉睡，并未让她彻底消失。</p>
+            <p>从一座汉代墓葬，到一件件留存至今的珍贵文物，历史为我们留下了重新认识她的线索。</p>
+            <p>透过考古与数字重现，我们尝试走进辛追的世界，探索她的身世、生活与身后故事。</p>
+            <p>这一次，让我们重新看见辛追。</p>
+          </div>
+
+          <div class="origin-copy origin-copy-en" lang="en">
+            <p>Two thousand years of slumber have not made her disappear.</p>
+            <p>From an ancient Han Dynasty tomb to the precious artifacts that have survived through time, history has left us clues to rediscover her story.</p>
+            <p>Through archaeological discoveries and digital reconstruction, we seek to step into Xin Zhui’s world and explore her origins, daily life, and the story of her afterlife.</p>
+            <p>This time, let us see Xin Zhui anew.</p>
+          </div>
+        </div>
+
+        <div class="origin-right" role="img" aria-label="女尸档案 01：身份。165 BCE、150 BCE、168 BCE、1972">
+          <!-- 底纹层：清除了前景的帛画砖红底纹 -->
+          <img class="archive-bg" src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796309960/archive-bg.webp" alt="">
+
+          <!-- 挂绳层：SVG 绘制的节点与吊绳；下端点内收并下探进画框，避免与黑卡分离 -->
+          <svg class="archive-hanger" viewBox="0 0 891 1182" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M125 325 L276 194 L441 325" fill="none" stroke="#000" stroke-width="2.5"/>
+            <circle cx="276" cy="194" r="15" fill="#000"/>
+          </svg>
+
+          <!-- 黑色介绍卡（含人形）：整卡可点击展开档案 -->
+          <label class="archive-hit" for="archive-modal-toggle" aria-label="展开身世初探档案"></label>
+          <img class="archive-card" src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796309942/archive-card.webp" alt="">
+
+          <!-- 时间轴文字层 -->
+          <div class="archive-timeline" aria-hidden="true">
+            <span class="time-item t1"><i class="dot solid"></i>165 BCE</span>
+            <span class="time-item t2"><i class="dot"></i>150 BCE</span>
+            <span class="time-item t3"><i class="dot"></i>168 BCE</span>
+            <span class="time-item t4"><i class="dot"></i>1972</span>
+          </div>
+        </div>
+
+        <!-- 档案弹窗：由上方复选框控制，无需 JavaScript -->
+        <div class="archive-modal" role="dialog" aria-modal="true" aria-labelledby="archive-modal-title">
+          <label class="archive-modal-backdrop" for="archive-modal-toggle" aria-label="关闭档案"></label>
+          <div class="archive-modal-panel">
+            <label class="archive-modal-close" for="archive-modal-toggle" aria-label="关闭档案">→</label>
+            <h2 id="archive-modal-title">身世初探</h2>
+            <p class="archive-modal-en">ORIGIN</p>
+            <div class="archive-modal-copy">
+              <p>辛追的出生与籍贯至今仍没有确切记载。</p>
+              <p>医学检测显示，她的童年可能生活于湖南地区。她并非一开始就是侯府贵妇，而可能来自普通家庭，后来因婚姻进入贵族阶层。</p>
+              <p>这让我们看到，一个两千年前女性身份变化的真实轨迹。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="site-nav" aria-label="Exhibition Chapters">
+        <a href="#top"><span>Home</span></a>
+        <a href="#discovery"><span>The Discovery</span><span>Behind Her Story</span></a>
+        <a href="#objects"><span>Objects That Tell</span><span>Her Story</span></a>
+        <a href="#faq"><span>Common Questions</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ④ 讲述她故事的文物（左侧文字 + 右侧主视觉） -->
+  <section class="screen screen-objects" id="objects" aria-label="讲述她故事的文物">
+    <div class="frame frame-objects">
+      <section class="objects" aria-labelledby="objects-title">
+        <div class="objects-left">
+          <p class="ghost-count" aria-hidden="true">05</p>
+          <h1 id="objects-title">讲述她<br>故事的文物</h1>
+          <p class="objects-en">OBJECTS THAT TELL HER STORY</p>
+
+          <div class="objects-copy objects-copy-cn">
+            <p>五件文物，串起辛追的一生。</p>
+            <p>从漆盒上的流云、帛书上的墨迹，到 T 形帛画里的升天想象，再到一方小小的印章与轻若烟雾的素纱襌衣——它们让一个名字重新变得具体。</p>
+            <p>每一件，都是她留给两千年后我们的自述。</p>
+          </div>
+
+          <div class="objects-copy objects-copy-en" lang="en">
+            <p>Five objects trace the arc of a single life.</p>
+            <p>From swirling lacquer and ink on silk to a funerary banner imagined for the afterlife, a small seal, and a robe light as mist — each one gives Xin Zhui a voice across two thousand years.</p>
+          </div>
+        </div>
+
+        <div class="objects-right" role="img" aria-label="深色织物拼贴背景上的五件文物：彩绘漆盒、马王堆帛书、T形帛画、妾辛追印、素纱襌衣">
+          <div class="objects-poster">
+            <img class="objects-poster-img" src="https://res.cloudinary.com/mhjwso5e/image/upload/v1796557639/objects-bg.webp" alt="">
+            <a class="obj-hot hs-lacquer" href="object-lacquer.html" aria-label="查看 彩绘漆盒 文物档案"><span class="hs-label">彩绘漆盒</span></a>
+            <a class="obj-hot hs-manuscript" href="object-manuscript.html" aria-label="查看 马王堆帛书 文物档案"><span class="hs-label">马王堆帛书</span></a>
+            <a class="obj-hot hs-painting" href="object-painting.html" aria-label="查看 T形帛画 文物档案"><span class="hs-label">T 形帛画</span></a>
+            <a class="obj-hot hs-seal" href="object-seal.html" aria-label="查看 妾辛追印章 文物档案"><span class="hs-label">妾辛追印</span></a>
+            <a class="obj-hot hs-garment" href="object-garment.html" aria-label="查看 素纱襌衣 文物档案"><span class="hs-label">素纱襌衣</span></a>
+          </div>
+        </div>
+      </section>
+
+      <nav class="site-nav" aria-label="Exhibition Chapters">
+        <a href="#top"><span>Home</span></a>
+        <a href="#discovery"><span>The Discovery</span><span>Behind Her Story</span></a>
+        <a href="#origin"><span>Who was Xin Zhui</span></a>
+        <a href="#faq"><span>Common Questions</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ⑤ 常见问题 / 页脚（设计 1280 × 767） -->
+  <section class="screen screen-footer" id="faq" aria-label="常见问题">
+    <div class="frame frame-footer">
+      <footer class="site-footer">
+        <div class="foot-head">
+          <div class="foot-title">
+            <h2>常见问题</h2>
+            <p class="foot-en">Common Problem</p>
+          </div>
+          <p class="foot-mark">湖南博物院<span>HUNAN MUSEUM</span></p>
+        </div>
+
+        <div class="foot-body">
+          <div class="foot-left">
+            <p class="foot-label">具体地址</p>
+            <p class="foot-address">湖南省长沙市开福区东风路50号</p>
+            <a class="foot-nav" href="https://www.hnmuseum.com/" target="_blank" rel="noopener">导航
+              <svg class="arr" viewBox="0 0 30 12" fill="none" aria-hidden="true"><path d="M0 6h27M21.5 1l5.5 5-5.5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+            </a>
+          </div>
+          <nav class="foot-links" aria-label="页脚导航">
+            <a href="#objects">版权与文化创作</a>
+            <a href="#objects">下载</a>
+            <a href="#origin">什么是新的</a>
+            <a href="#faq">联系我们</a>
+          </nav>
+        </div>
+
+        <div class="foot-base">
+          <span>© 2026 湖南博物院 · 版权所有</span>
+          <span>辛追的一生 · The Life of Xin Zhui</span>
+        </div>
+      </footer>
+      <nav class="site-nav" aria-label="Exhibition Chapters">
+        <a href="#top"><span>Home</span></a>
+        <a href="#discovery"><span>The Discovery</span><span>Behind Her Story</span></a>
+        <a href="#origin"><span>Who was Xin Zhui</span></a>
+        <a href="#objects"><span>Objects That Tell</span><span>Her Story</span></a>
+      </nav>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
